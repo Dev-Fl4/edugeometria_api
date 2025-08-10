@@ -31,7 +31,7 @@ const authService = {
           pass: process.env.EMAIL_PASS,
         },
       });
-      const verificationLink = `http://localhost:3000/auth/verify-token?token=${token}`;
+      const verificationLink = `https://edugeometriaapi-production.up.railway.app/auth/verify-token?token=${token}`;
     await transporter.sendMail({
       from: `"Mi App" <${process.env.EMAIL_USER}>`,
       to: data.email,
